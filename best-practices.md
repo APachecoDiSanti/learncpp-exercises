@@ -191,4 +191,3 @@
 
 # 5.8 - Introduction to std::string_view
 1. Prefer std::string_view over std::string when you need a read-only string, especially for function parameters.
-1. 

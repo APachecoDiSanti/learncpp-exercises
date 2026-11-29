@@ -1,0 +1,79 @@
+Question #1
+Why are named constants often a better choice than literal constants?
+
+Answer: Literal constants may be hard to understand if they're not named. 
+Named constants provide documentation to help understand for future maintenance.
+Plus, named constants can be referenced and changed in one place so it spreads
+to everywhere it's being used.
+
+Why are const/constexpr variables usually a better choice than #defined symbolic constants?
+
+Answer: Preprocessor text substitution lacks C++ syntax so we're unable to detect
+some issues, plus they don't show up in the debugger and their names may collide
+easily with others as they're not scoped to the current file only.
+
+
+Question #2
+Find 3 issues in the following code:
+
+#include <cstdint> // for std::uint8_t
+#include <iostream>
+
+int main()
+{
+  std::cout << "How old are you?\n";
+
+  std::uint8_t age{};
+  std::cin >> age;
+
+  std::cout << "Allowed to drive a car in Texas: ";
+
+  if (age >= 16)
+      std::cout << "Yes";
+  else
+      std::cout << "No";
+
+  std::cout << '.\n';
+
+  return 0;
+}
+
+Sample desired output:
+
+How old are you?
+6
+Allowed to drive a car in Texas: No
+
+How old are you?
+19
+Allowed to drive a car in Texas: Yes
+
+Answer:
+1. It's not clear why 16 is being used as a threshold for age.
+2. An unsigned integer of length 8 will be treated as a character by the compiler.
+It will read only one character and then use its ASCII code when comparing to 16
+which will be wrong.
+3. '.\n' should be using double quotes as it has two characters.
+
+
+Question #3
+What are the primary differences between std::string and std::string_view?
+
+Answer: std::string makes its own copy of the initialization value and will be 
+copied to a new instance if used as parameter type on a function.
+std::string_view doesn't make a copy so it's faster and can show the whole string 
+or a substring but it doesn't keep track of the initialization value changes.
+
+
+What can go wrong when using a std::string_view?
+
+Answer:  The initialization value string must have a longer lifecycle than the view
+and if it changes the view must be re-initialized with it to keep track of the new
+value and avoid undefined behavior.
+
+
+Question #5
+In the solution to the above quiz, why can’t variable age1 in main be constexpr?
+
+Answer: Because the value of age1 is not known at compile time which is a requirement
+to declare a variable as constexpr.
