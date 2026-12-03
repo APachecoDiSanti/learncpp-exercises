@@ -218,3 +218,8 @@
 
 # 6.7 — Relational operators and floating point comparisons
 1. Don’t add unnecessary == or != to conditions. It makes them harder to read without offering any additional value.
+
+
+# 6.8 - Logical operators
+1. If logical NOT is intended to operate on the result of other operators, the other operators and their operands need to be enclosed in parentheses.
+2. When mixing logical AND and logical OR in a single expression, explicitly parenthesize each operation to ensure they evaluate how you intend.

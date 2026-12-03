@@ -1,0 +1,25 @@
+Question #1
+
+Evaluate the following expressions.
+
+Note: in the following answers, we “explain our work” by showing you the steps taken to get to the final answer. The steps are separated by a => symbol. Expressions that were ignored due to the short circuit rules are placed in square brackets. For example
+(1 < 2 || 3 != 3) =>
+(true || [3 != 3]) =>
+(true) =>
+true
+means we evaluated (1 < 2 || 3 != 3) to arrive at (true || [3 != 3]) and evaluated that to arrive at “true”. The 3 != 3 was never executed due to short circuiting.
+
+a) (true && true) || false
+Answer: true
+
+b) (false && true) || true
+Answer: true
+
+c) (false && true) || false || true
+Answer: true
+
+d) (5 > 6 || 4 > 3) && (7 > 8)
+Answer: false
+
+e) !(7 > 6 || 3 > 4)
+Answer: false
