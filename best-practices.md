@@ -200,3 +200,7 @@
 
 # 6.3 - Remainder and Exponentiation
 1. Prefer to compare the result of the remainder operator (operator%) against 0 if possible.
+
+
+# 6.4 - Increment/decrement operators, and side effects
+1. Favor the prefix versions, as they are more performant and less likely to cause surprises.
