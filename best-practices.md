@@ -214,3 +214,7 @@
 1. Parenthesize the entire conditional operation (including operands) when used in a compound expression.
 2. For readability, consider parenthesizing the condition if it contains any operators (other than the function call operator).
 3. Prefer to avoid the conditional operator in complicated expressions.
+
+
+# 6.7 — Relational operators and floating point comparisons
+1. Don’t add unnecessary == or != to conditions. It makes them harder to read without offering any additional value.
