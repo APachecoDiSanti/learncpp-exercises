@@ -1,0 +1,5 @@
+Question #1
+What does the following expression evaluate to? 6 + 5 * 4 % 3
+
+Answer: 8
+
