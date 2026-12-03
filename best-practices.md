@@ -191,3 +191,8 @@
 
 # 5.8 - Introduction to std::string_view
 1. Prefer std::string_view over std::string when you need a read-only string, especially for function parameters.
+
+
+# 6.1 - Operator precedence and associativity
+1. Use parentheses to make it clear how a non-trivial compound expression should evaluate (even if they are technically unnecessary).
+2. Expressions with a single assignment operator do not need to have the right operand of the assignment wrapped in parenthesis.
