@@ -204,3 +204,7 @@
 
 # 6.4 - Increment/decrement operators, and side effects
 1. Favor the prefix versions, as they are more performant and less likely to cause surprises.
+
+
+# 6.5 - The comma operator
+1. Avoid using the comma operator, except within for loops.
