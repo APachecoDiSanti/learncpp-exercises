@@ -208,3 +208,9 @@
 
 # 6.5 - The comma operator
 1. Avoid using the comma operator, except within for loops.
+
+
+# 6.6 - The conditional operator
+1. Parenthesize the entire conditional operation (including operands) when used in a compound expression.
+2. For readability, consider parenthesizing the condition if it contains any operators (other than the function call operator).
+3. Prefer to avoid the conditional operator in complicated expressions.
