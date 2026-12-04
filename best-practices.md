@@ -223,3 +223,7 @@
 # 6.8 - Logical operators
 1. If logical NOT is intended to operate on the result of other operators, the other operators and their operands need to be enclosed in parentheses.
 2. When mixing logical AND and logical OR in a single expression, explicitly parenthesize each operation to ensure they evaluate how you intend.
+
+
+# O.1 - Bit flags and bit manipulation via std::bitset
+1. Bit manipulation is one of the few times when you should unambiguously use unsigned integers (or std::bitset).
