@@ -227,3 +227,8 @@
 
 # O.1 - Bit flags and bit manipulation via std::bitset
 1. Bit manipulation is one of the few times when you should unambiguously use unsigned integers (or std::bitset).
+
+
+# O.2 — Bitwise operators
+1. To avoid surprises, use the bitwise operators with unsigned integral operands or `std::bitset`.
+2. Avoid bit shifting on integral types smaller than int whenever possible.

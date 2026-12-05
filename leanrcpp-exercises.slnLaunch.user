@@ -12,7 +12,7 @@
     "Name": "current",
     "Projects": [
       {
-        "Path": "6.x-quiz-q1\\6.x-quiz-q1.vcxproj",
+        "Path": "O.2-quiz-q3\\O.2-quiz-q3.vcxproj",
         "Action": "Start"
       }
     ]
