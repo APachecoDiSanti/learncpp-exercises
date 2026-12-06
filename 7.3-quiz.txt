@@ -1,0 +1,17 @@
+Question #2
+What’s the difference between a variable’s scope, duration, and lifetime? By default, what kind of scope and duration do local variables have (and what do those mean)?
+
+Answer:
+    Scope is a compilation property of a variable and it refers to the places where
+    you can make reference to it. Once a variable's out of scope, it can no longer be referenced.
+
+    Duration refers to when a variable is created and destroyed in the source code.
+
+    Lifetime is a runtime property of a variable and it refers to the actual 
+    timeframe from the moment a variable is defined to when it's removed from memory.
+
+    Local variables have block scope and duration, that means that they live within
+    the block they were defined and may be accessible within nested blocks in that
+    same block. But thery aren't accessible outside of them.
+    They have automatic duration and are created where defined and destroyed when
+    the block ends.

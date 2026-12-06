@@ -236,3 +236,7 @@
 
 # 7.1 - Compound statements (blocks)
 1. Keep the nesting level of your functions to 3 or less. If your function has a need for more nested levels, consider refactoring your function into sub-functions.
+
+
+# 7.3 - Local variables
+1. Define variables in the most limited existing scope. Avoid creating new blocks whose only purpose is to limit the scope of variables.
