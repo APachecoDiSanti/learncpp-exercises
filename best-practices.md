@@ -232,3 +232,7 @@
 # O.2 — Bitwise operators
 1. To avoid surprises, use the bitwise operators with unsigned integral operands or `std::bitset`.
 2. Avoid bit shifting on integral types smaller than int whenever possible.
+
+
+# 7.1 - Compound statements (blocks)
+1. Keep the nesting level of your functions to 3 or less. If your function has a need for more nested levels, consider refactoring your function into sub-functions.
