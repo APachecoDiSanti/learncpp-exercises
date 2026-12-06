@@ -1,0 +1,65 @@
+Question #1
+Convert 0100 1101 to decimal.
+
+Answer:
+1 + 4 + 8 + 64 = 77
+
+
+Question #2
+Convert 93 to an 8-bit unsigned binary number, using both methods 1 and 2 above.
+
+Answer:
+Method 1:
+    93 / 2 = 46 (1)
+    46 / 2 = 23 (0)
+    23 / 2 = 11 (1)
+    11 / 2 = 05 (1)
+    05 / 2 = 02 (1)
+    02 / 2 = 01 (0)
+    01 / 2 = 00 (1)
+
+    93 == 0101 1101
+
+Method 2:
+    93 >= 128 ? NO -> 0
+    93 >= 64 ? YES -> 1 (93 - 64 = 29)
+    29 >= 32 ?  NO -> 0
+    29 >= 16 ? YES -> 1 (29 - 16 = 13)
+    13 >= 8 ?  YES -> 1 (13 - 8 = 5)
+    5 >= 4 ?   YES -> 1 (5 - 4 = 1)
+    1 >= 2 ?    NO -> 0 (2 - 1 = 1)
+    1 >= 1 ?   YES -> 1 (1 - 1 = 0)
+
+    93 == 0101 1101
+
+
+Question #3
+Convert -93 to an 8-bit signed binary number (using two’s complement).
+
+Answer:
+    93 == 0101 1101
+
+    ~(0101 1101) == 1010 0010
+    1010 0010 + 1 == 1010 0011
+
+    -93 == 1010 0011
+
+
+Question #4
+Convert 1010 0010 to an unsigned decimal number.
+
+Answer:
+    1010 0010 == 128 + 32 + 2 == 162
+
+
+Question #5
+Convert 1010 0010 to a signed decimal number (assume two’s complement).
+
+Answer:
+
+~(1010 0010) == 0101 1101
+    0101 1101 + 1 == 0101 1110
+
+    0101 1110 == 64 + 16 + 8 + 4 + 2 == 94
+
+    1010 0010 == -94
