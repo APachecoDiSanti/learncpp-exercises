@@ -249,3 +249,8 @@
 
 # 7.5 - Variable shadowing (name hiding)
 1. Avoid variable shadowing.
+
+
+# 7.6 - Internal linkage
+1. Give identifiers internal linkage when you have an explicit reason to disallow access from other files.
+2. Consider giving all identifiers you don’t want accessible to other files internal linkage (use an unnamed namespace for this).
