@@ -245,3 +245,7 @@
 # 7.4 - Introduction to global variables
 1. Prefer defining global variables inside a namespace rather than in the global namespace.
 2. Consider using a “g” or “g_” prefix when naming global variables (especially those defined in the global namespace), to help differentiate them from local variables and function parameters.
+
+
+# 7.5 - Variable shadowing (name hiding)
+1. Avoid variable shadowing.
