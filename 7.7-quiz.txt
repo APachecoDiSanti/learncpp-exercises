@@ -1,0 +1,16 @@
+Question #1
+What’s the difference between a variable’s scope, duration, and linkage? What kind of scope, duration, and linkage do global variables have?
+
+Answer:
+    Scope: Compilation property that determines in what code sections one can make
+        reference to an object.
+
+    Duration: The program section from object definition to its destruction.
+
+    Linkage: Determines if an object may be referenced only within the same file,
+        or from another file.
+
+    Global variables have global scope (entire file), global duration (they are defined
+        before running main() and die after it finishes) and internal linkage if constant
+        and external linkage if not constant. Static and extern can be used to change
+        the linkage of global variables.
