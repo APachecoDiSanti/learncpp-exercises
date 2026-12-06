@@ -240,3 +240,8 @@
 
 # 7.3 - Local variables
 1. Define variables in the most limited existing scope. Avoid creating new blocks whose only purpose is to limit the scope of variables.
+
+
+# 7.4 - Introduction to global variables
+1. Prefer defining global variables inside a namespace rather than in the global namespace.
+2. Consider using a “g” or “g_” prefix when naming global variables (especially those defined in the global namespace), to help differentiate them from local variables and function parameters.
