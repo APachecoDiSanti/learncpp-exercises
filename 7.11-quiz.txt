@@ -1,0 +1,9 @@
+Question #1
+What effect does using keyword static have on a global variable? What effect does it have on a local variable?
+
+Answer:
+    A static global variable makes it have internal linkage and it can no longer
+    be used from another source file.
+    A static local variable makes its duration change from definition -> end of block
+    to program start -> program end. It is initialized once and holds its value 
+    when the program leaves its local scope and comes back again to it.

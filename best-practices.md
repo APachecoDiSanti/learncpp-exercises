@@ -272,3 +272,9 @@
 
 # 7.10 - Sharing global constants across multiple files (using inline variables)
 1. If you need global constants and your compiler is C++17 capable, prefer defining inline constexpr global variables in a header file.
+
+
+# 7.11 - Static local variables
+1. Initialize your static local variables. Static local variables are only initialized the first time the code is executed, not on subsequent calls.
+2. Const static local variables are generally okay to use.
+3. Non-const static local variables should generally be avoided. If you do use them, ensure the variable never needs to be reset, and isn’t used to alter program flow.
