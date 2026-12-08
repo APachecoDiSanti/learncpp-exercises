@@ -268,3 +268,7 @@
 # 7.9 - Inline functions and variables
 1. Do not use the inline keyword to request inline expansion for your functions.
 2. Avoid the use of the inline keyword unless you have a specific, compelling reason to do so (e.g. you’re defining those functions or variables in a header file).
+
+
+# 7.10 - Sharing global constants across multiple files (using inline variables)
+1. If you need global constants and your compiler is C++17 capable, prefer defining inline constexpr global variables in a header file.
