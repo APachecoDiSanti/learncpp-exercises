@@ -259,3 +259,7 @@
 # 7.7 - External linkage and variable forward declarations
 1. Only use extern for global variable forward declarations or const global variable definitions.
 2. Do not use extern for non-const global variable definitions (they are implicitly extern).
+
+
+# 7.8 - Why (non-const) global variables are evil
+1. Use local variables instead of global variables whenever possible.
