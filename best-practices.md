@@ -263,3 +263,8 @@
 
 # 7.8 - Why (non-const) global variables are evil
 1. Use local variables instead of global variables whenever possible.
+
+
+# 7.9 - Inline functions and variables
+1. Do not use the inline keyword to request inline expansion for your functions.
+2. Avoid the use of the inline keyword unless you have a specific, compelling reason to do so (e.g. you’re defining those functions or variables in a header file).
