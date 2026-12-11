@@ -278,3 +278,8 @@
 1. Initialize your static local variables. Static local variables are only initialized the first time the code is executed, not on subsequent calls.
 2. Const static local variables are generally okay to use.
 3. Non-const static local variables should generally be avoided. If you do use them, ensure the variable never needs to be reset, and isn’t used to alter program flow.
+
+
+# 7.13 - Using declarations and using directives
+1. Prefer explicit namespace qualifiers over using-statements.
+2. Avoid using-directives altogether (except using namespace std::literals to access the s and sv literal suffixes). Using-declarations are okay in .cpp files, after the #include directives. Do not use using-statements in header files (especially in the global namespace of header files).

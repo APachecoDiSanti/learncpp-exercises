@@ -345,6 +345,13 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "quiz", "quiz", "{0422DD71-C
 		7.7-quiz.txt = 7.7-quiz.txt
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "7.11-static-local-vars", "7.11-static-local-vars", "{81C99065-CA67-40BE-A2FC-55CA47E3CA0D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "quiz", "quiz", "{F57C0EB8-7CCA-4CC5-B0BA-5B6C77E59CEF}"
+	ProjectSection(SolutionItems) = preProject
+		7.11-quiz.txt = 7.11-quiz.txt
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -789,6 +796,8 @@ Global
 		{EC7E5FEB-0C52-4735-AC09-671F47F55C17} = {A2B50AD4-E9D7-489B-9E8C-C6A8F4F785D9}
 		{A9716E5B-CAB8-40C6-9442-F68CD977BB92} = {A2B50AD4-E9D7-489B-9E8C-C6A8F4F785D9}
 		{0422DD71-C90B-493D-AA63-6B4259D3E2B6} = {A9716E5B-CAB8-40C6-9442-F68CD977BB92}
+		{81C99065-CA67-40BE-A2FC-55CA47E3CA0D} = {A2B50AD4-E9D7-489B-9E8C-C6A8F4F785D9}
+		{F57C0EB8-7CCA-4CC5-B0BA-5B6C77E59CEF} = {81C99065-CA67-40BE-A2FC-55CA47E3CA0D}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {CB3DC344-A190-4561-8438-25DA4D54684B}
