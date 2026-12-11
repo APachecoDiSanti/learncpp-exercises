@@ -283,3 +283,8 @@
 # 7.13 - Using declarations and using directives
 1. Prefer explicit namespace qualifiers over using-statements.
 2. Avoid using-directives altogether (except using namespace std::literals to access the s and sv literal suffixes). Using-declarations are okay in .cpp files, after the #include directives. Do not use using-statements in header files (especially in the global namespace of header files).
+
+
+# 7.14 - Unnamed and inline namespaces
+1. Prefer unnamed namespaces when you have content you want to keep local to a translation unit.
+2. Avoid unnamed namespaces in header files.
